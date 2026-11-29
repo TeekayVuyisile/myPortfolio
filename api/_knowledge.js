@@ -16,7 +16,7 @@ responsive, user-friendly web applications. He is skilled in front-end and back-
 database management, and cloud technologies. He follows Agile methodologies, focuses on clean
 code principles, and prioritizes user-centered design in his projects.
 
-Quick stats: 8 personal projects deployed live, 3 client systems delivered, 6+ technologies used regularly,
+Quick stats: 7 personal projects deployed live, 3 client systems delivered, 6+ technologies used regularly,
 100% client satisfaction on delivered work.
 
 WORK EXPERIENCE
@@ -104,16 +104,7 @@ His work systems at DEDAT and Awrise are described under WORK EXPERIENCE above, 
    Tech: React, WebRTC, Socket.IO, MediaPipe, Web Speech API, Node.js, Express, SQLite, Tailwind CSS.
    Live: https://signconnect-app.onrender.com | Code: github.com/TeekayVuyisile/SignConnect
 
-5. EduLens LMS. Multi-school learning management system for South African Foundation Phase
-   (Grade R-3): CAPS-aligned marks on the 7-level scale, parent access, AI-generated worksheets
-   (Groq with model fallback), invite-only accounts with hashed single-use tokens, Excel register
-   import with validation, school-scoped data isolation verified by security tests, and security
-   hardening since the MVP (SQL injection, XSS and stored-password fixes). GitHub Actions CI.
-   Tech: React 19, Node.js, Express 5, PostgreSQL (Neon), Groq, React Bootstrap, Render.
-   A captioned demo video plays from the "Watch Demo" button in this project's popup on the portfolio.
-   Live: https://edulens-lms.onrender.com | Code: github.com/TeekayVuyisile/edulens_mvp
-
-6. AI Travel Planner. Group trip planner: weather-aware AI itineraries (Groq with strict JSON
+5. AI Travel Planner. Group trip planner: weather-aware AI itineraries (Groq with strict JSON
    schemas), places verified on OpenStreetMap, packing lists with reasons, group roles and voting,
    multi-currency shared expenses with minimal settle-up, a streaming trip assistant, PDF export,
    fallbacks for every external API. 56 tests, GitHub Actions CI. Tech: React 19, Node.js, Express,
@@ -121,7 +112,7 @@ His work systems at DEDAT and Awrise are described under WORK EXPERIENCE above, 
    A captioned demo video plays from the "Watch Demo" button in this project's popup on the portfolio.
    Live: https://ai-travel-assistant-cp6l.onrender.com | Code: github.com/TeekayVuyisile/AI-Travel-Planner
 
-7. Mafia: The Underground Society. Real-time multiplayer social deduction game for 4-10 players:
+6. Mafia: The Underground Society. Real-time multiplayer social deduction game for 4-10 players:
    secret roles, private Mafia and graveyard chats, text-to-speech narrator, server-authoritative
    state with session-authenticated sockets, restart-proof rooms persisted to PostgreSQL, email and
    Google sign-in (Better Auth), XP, ranks and a leaderboard. Tech: React, Socket.IO, Node.js,
@@ -129,7 +120,7 @@ His work systems at DEDAT and Awrise are described under WORK EXPERIENCE above, 
    A captioned demo video plays from the "Watch Demo" button in this project's popup on the portfolio.
    Live: https://mafia-game-opal.vercel.app | Code: github.com/TeekayVuyisile/mafia-game
 
-8. AI Mock Interview Coach. Voice-driven mock interviews: questions tailored to an uploaded CV and
+7. AI Mock Interview Coach. Voice-driven mock interviews: questions tailored to an uploaded CV and
    job description (Google Gemini), spoken questions and live transcripts (Web Speech API), scored
    feedback across five categories. CVs are parsed in serverless functions and never stored.
    Tech: React, Vite, Vercel Serverless, Google Gemini, Web Speech API, Framer Motion.
