@@ -256,31 +256,6 @@ const Projects = () => {
       ]
     },
     {
-      id: 5,
-      title: "EduLens LMS",
-      kind: "School Platform",
-      tags: ["ai", "fullstack"],
-      shortDescription: "Learning platform for South African Foundation Phase schools (Grade R to 3), with CAPS-aligned marks and AI worksheets.",
-      fullDescription: "A multi-school learning management system for South African Foundation Phase (Grade R to 3). School admins manage classes and learners, teachers record marks against the CAPS curriculum and its 7-level achievement scale, parents follow their children's progress from their phones, and AI writes printable, curriculum-aligned worksheets. Every query is scoped to the caller's school and role, and security tests check that nothing leaks between schools. Since the MVP I hardened it substantially: fixed SQL injection with column allow-lists, scrubbed passwords an old logger had stored, replaced public uploads with authenticated downloads and swapped AI-written HTML for validated JSON to remove an XSS risk. Staff and parents are invited with single-use hashed tokens, class capacity is enforced with row locks, and the Excel register import shows every row's problems before saving. CI runs lint, tests and builds for both apps.",
-      technologies: ["React", "Node.js", "Express 5", "PostgreSQL", "Groq LLM", "React Bootstrap", "GitHub Actions"],
-      image: "/assets/edulens.webp",
-      githubLink: "https://github.com/TeekayVuyisile/edulens_mvp",
-      demoLink: "https://edulens-lms.onrender.com/",
-      demoVideo: {
-        src: "/assets/edulens-demo.mp4",
-        poster: "/assets/edulens-demo-poster.webp",
-        caption: "A 1.5-minute tour: a teacher capturing marks and generating an AI worksheet, the school admin's reports and year end, and the parent view."
-      },
-      features: [
-        "Roles for super admin, school admin, teacher and parent",
-        "CAPS-aligned marks with a 7-level achievement scale and progress tracking",
-        "AI worksheet generation with automatic model fallback",
-        "Multi-school data isolation verified by security tests",
-        "Excel register import with row-by-row validation",
-        "One-click demo school with teacher, admin and parent accounts"
-      ]
-    },
-    {
       id: 6,
       title: "AI Travel Planner",
       kind: "Group Trip Planner",
